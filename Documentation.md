@@ -92,7 +92,7 @@ Deletes a text command (see !addcmd). Requires mod permissions or higher.
 
 ## VIP
 
-VIP old status is added when
+VIP gold status is added when
 * User donates 50 USD. Adds 4 weeks. Requires that user name in donation matches Twitch user name in chat, otherwise gold VIP needs to be added manually.
 * User subscribes with T3. Adds 2 weeks.
 * User gets a T3 gift subscription. Adds 1 week to the giver and 1 week to the user who got the gift.
