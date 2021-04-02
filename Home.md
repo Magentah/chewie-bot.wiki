@@ -1,28 +1,155 @@
 # Commands
 
-| Command          |   Parameters  | Notes | Alias        |
-|------------------|:-------------:|-------|--------------|
-| !joinarena       |               |       |              |
-| !startarena      |               |       |              |
-| !auction         |               |       |              |
-| !bid             |               |       |              |
-| !duel            |               |       |              |
-| !accept          |               |       |              |
-| !weapon          |               |       |              |
-| !addalias        |               |       |              |
-| !addcmd          |               |       |              |
-| !addpermanentvip |               |       | !addpermavip |
-| !addvip          |               |       |              |
-| !vip             |               |       |              |
-| !addsong         |               |       |              |
-| !bankheist       |               |       |              |
-| !delalias        |               |       |              |
-| !delcmd          |               |       |              |
-| !give            |               |       |              |
-| !goldsong        |               |       |              |
-| !points          |               |       | !chews       |
-| !redeem          |               |       | !chews       |
-| !song            |               |       | !currentsong |
+## Games
+
+### Arena
+
+How the game works:
+
+1. First user starts a tournament with !startarena (only allowed for mods).
+2. Any amount of users can join with !joinarena (waiting 2 minutes for participants to enter)
+3. 1st, 2nd and 3rd place will be determined and awarded with points, a minimum of 4 participants is required.
+
+#### !startarena `<wager>`
+Starts arena with a certain entrance fee.
+Requires mod permissions or higher.
+
+#### !joinarena
+User joins an arena event with the determined entrance fee.
+
+### Auction
+
+How it works:
+1. Mod starts auction with `!auction <minamount> <item> <duration>`
+2. Any amount of users can join with `!bid <amount>` while auction is running. Adds an additonal 20 seconds to the timer if a bid has been made near the end of the auction.
+3. Winner is user with highest bid.
+
+#### !auction `<minamount> <item> [optional <duration>]`
+
+Starts a new auction with a minimum bid (can be 0), an item (single word) and a maximum duration in minutes. If no duration is specified, the auction ends when manually closed. Requires mod permissions or higher.
+
+#### !auction `close`
+Closes an auction and announces the highest bidder. Requires mod permissions or higher.
+
+#### !bid `<amount>`
+User places a bid with specified amount in the current auction. Adds 20 seconds to the duration of the auction if bid has been placed near the end of the auction.
+
+### Duel
+How the game works:
+
+1. First user announces a duel (simple rock, paper, scissors game).
+2. Targeted user (or any user if no target has been specified) can use !accept to participate.
+3. Each user announces a weapon choice to the bot (per whisper).
+4. When the time limit has passed, the result of the duel is determined. If one user has not set a weapon, the duel is cancelled. If both users use the same weapon, duel ends in a draw and both users lose some points. Otherwise one of the users wins the points.
+
+#### !duel `<username> <wager>`
+
+Starts duel against a specific user. Targeted user needs to use !accept for the duel to start.
+
+#### !duel `<wager>`
+
+Starts duel with the specified wager. Any user (but only one) can use !accept to participate.
+
+#### !accept
+
+Used to participate in the duel.
+
+#### !rock, !paper, !scissors
+
+Command to set weapon choice, needs to be whispered to the bot.
+
+### Bankheist
+How the game works:
+
+1. First user starts a bankheist with `!bankheist <amount>`
+2. Any amount of users can join using `!bankheist <amount>` (each user can choose an individual amount).
+3. After the time has passed, the heist is initiated. Users will win (get a certain percentage their points bonus) or lose (lose all points that have been put in) randomly.
+
+#### !bankheist `<amount>`
+
+Starts or joins a bankheist with a certain amount of chews as wager.
+
+## Administration
+#### !addalias `<name> <command> [optional <arguments>]`
+
+Adds an alias (`<name>`) for an existing command (`<command>`) which can be called with a list of arguments (optional). Requires mod permissions or higher.
+
+#### !addcmd `<name> <message>`
+
+Adds a new command that outputs a specified message. Requires mod permissions or higher.
+
+#### !addsong `<url>`
+
+Adds a new song to the song queue. Requires mod permissions or higher.
+
+#### !delalias `<name>`
+
+Deletes a command alias (see !addalias). Requires mod permissions or higher.
+
+#### !delcmd `<name>`
+
+Deletes a text command (see !addcmd). Requires mod permissions or higher.
+
+## VIP
+
+VIP old status is added when
+* User donates 50 USD. Adds 4 weeks. Requires that user name in donation matches Twitch user name in chat, otherwise gold VIP needs to be added manually.
+* User subscribes with T3. Adds 2 weeks.
+* User gets a T3 gift subscription. Adds 1 week to the giver and 1 week to the user who got the gift.
+
+When gold VIP is given to the user, it starts at the day of the subscription and ends within 7 days (× number of weeks). So a subscription started at Monday is valid until Sunday (inclusive), a subscription starting at Tuesday is valid until Monday (inclusive). This means that a user has always 7 days time to make a request independently of when the subscription starts. However, if subscription starts on Friday and a request is made that day, the user cannot make another request before Friday next week.
+
+When permanent VIP gold is given to the user, it adds one permanent request and one week of regular VIP gold. When a goldsong is then used, it will always decrease the amount of permanent requests by one (if any are left), independently of a regular VIP gold. This way getting a permanent request will not void an active (or added later) VIP gold status.
+
+### Example
+| Event                                                  | VIP valid until  | VIP permanent requests | Last request made | Earliest next request |
+|--------------------------------------------------------|------------------|------------------------|-------------------|-----------------------|
+| April 1st (Thu): User gets 1 month (= 4 weeks) of gold | April 28th (Wed) | 0                      |                   |                       |
+| April 2nd (Fri): User requests a song                  | ""               | ""                     | April 2nd (Fri)   | April 8th (Thu)       |
+| April 5th (Mon): User gets one permanent request       | May 5th (Wed)    | 1                      | ""                | ""                    |
+| April 8th (Thu) User requests a song                   | ""               | 0                      | April 8th (Thu)   | April 15th (Thu)      |
+
+#### !addpermanentvip `<user> <amount>`
+#### !addpermavip `<user> <amount>`
+
+Adds a number of permanent VIP requests to a user. Also increases the VIP expiry by `<amount> * one week`. Requires Broadcaster permissions or higher.
+
+#### !addvip `<user> <weeks>`
+
+Adds a number of gold VIP weeks to a user. Requires Broadcaster permissions or higher.
+
+#### !vip
+
+Outputs VIP status information for a user. This includes number of permanent VIP requests, VIP expiry date and date of last VIP request made.
+
+#### !goldsong `<url>`
+
+Adds a song to the song queue if VIP gold status is active.
+
+## Points
+#### !give `<user> <amount>`
+
+Gives the target user the specified amount of points (removes points from the giving user).
+
+#### !points
+#### !chews
+
+Displays the amount of chews of the user.
+
+## Other
+#### !redeemclap
+#### !redeemcatjam
+#### !redeemcomfy
+
+Triggers an animation and removes 500 points from the user.
+
+#### !song
+#### !currentsong 
+
+Outputs the first song in the song queue and its requester in chat.
+
+
+
 
 
     
