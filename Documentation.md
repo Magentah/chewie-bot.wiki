@@ -72,7 +72,7 @@ Starts or joins a bankheist with a certain amount of chews as wager.
 ## Administration
 #### !addalias `<name> <command> [optional <arguments>]`
 
-Adds an alias (`<name>`) for an existing command (`<command>`) which can be called with a list of arguments (optional). Requires mod permissions or higher.
+Adds an alias (`<name>` without `!`) for an existing command (`<command>` without `!`) which can be called with a list of arguments (optional). Requires mod permissions or higher.
 
 #### !addcmd `<name> <message>`
 
