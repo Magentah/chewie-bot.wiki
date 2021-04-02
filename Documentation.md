@@ -90,6 +90,24 @@ Deletes a command alias (see !addalias). Requires mod permissions or higher.
 
 Deletes a text command (see !addcmd). Requires mod permissions or higher.
 
+## Quotes
+
+#### !addquote `<author>` `<text>`
+
+Saves a quote to the database with author (the person who said it), text and date.
+
+#### !delquote `<id>`
+
+Deletes a quote with the given ID from the database.
+
+#### !quote
+
+Posts a random quote from the database to the chat.
+
+#### !quote `<search>`
+
+If an ID is given, posts the quote with the ID in chat. Otherwise searches for a quote that contains the given term.
+
 ## VIP
 
 VIP gold status is added when
@@ -147,9 +165,3 @@ Triggers an animation and removes 500 points from the user.
 #### !currentsong 
 
 Outputs the first song in the song queue and its requester in chat.
-
-
-
-
-
-    
