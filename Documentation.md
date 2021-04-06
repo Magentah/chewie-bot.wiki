@@ -145,6 +145,12 @@ Outputs VIP status information for a user. This includes number of permanent VIP
 Adds a song to the song queue if VIP gold status is active.
 
 ## Points
+#### !add `<user> <amount>`
+#### !addpoints `<user> <amount>`
+#### !addchews `<user> <amount>`
+
+Adds the specified amount of points to the target user. Requires moderator permissions or higher.
+
 #### !give `<user> <amount>`
 
 Gives the target user the specified amount of points (removes points from the giving user).
