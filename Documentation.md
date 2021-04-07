@@ -90,6 +90,13 @@ Deletes a command alias (see !addalias). Requires mod permissions or higher.
 
 Deletes a text command (see !addcmd). Requires mod permissions or higher.
 
+#### !renameuser `<oldname>` `<newname>`
+#### !rename `<oldname>` `<newname>`
+
+Renames a user in the database. To be used when user has changed the Twitch user name. Requires mod permissions or higher.
+
+If database already has a user with the new user name, points of that user will be added to the old user, new user will be deleted and old user will be renamed.
+
 ## Quotes
 
 #### !addquote `<author>` `<text>`
