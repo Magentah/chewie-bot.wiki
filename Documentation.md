@@ -162,10 +162,10 @@ Adds the specified amount of points to the target user. Requires moderator permi
 
 Gives the target user the specified amount of points (removes points from the giving user).
 
-#### !points
-#### !chews
+#### !points `[<user>]`
+#### !chews `[<user>]`
 
-Displays the amount of chews of the user.
+Displays the amount of chews of the given user user. "User" argument can only be used by mods to check the points of any user.
 
 ## Other
 #### !redeemclap
