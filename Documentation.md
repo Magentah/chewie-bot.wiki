@@ -167,6 +167,10 @@ Gives the target user the specified amount of points (removes points from the gi
 
 Displays the amount of chews of the given user user. "User" argument can only be used by mods to check the points of any user.
 
+#### !top `[<number>]`
+
+Displays the top 10 or `<number>` (max. 25) users with the highest amount of points (showing rank, username and points).
+
 ## Other
 #### !redeemclap
 #### !redeemcatjam
