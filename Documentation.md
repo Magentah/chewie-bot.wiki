@@ -78,6 +78,8 @@ Adds an alias (`<name>`) for an existing command (`<command>`) which can be call
 
 Adds a new command that outputs a specified message. Requires mod permissions or higher.
 
+Messages may contain placeholders like {1}, {2} etc. which will be filled with arguments provided to the command. If arguments are used, the command text will not be displayed if arguments are missing.
+
 #### !addsong `<url>`
 
 Adds a new song to the song queue. Requires mod permissions or higher.
