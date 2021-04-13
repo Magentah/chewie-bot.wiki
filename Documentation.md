@@ -178,7 +178,7 @@ Displays the top 10 or `<number>` (max. 25) users with the highest amount of poi
 #### !redeemcatjam
 #### !redeemcomfy
 
-Triggers an animation and removes 500 points from the user.
+Triggers an animation and removes 50 (by default) points from the user.
 
 #### !song
 #### !currentsong 
