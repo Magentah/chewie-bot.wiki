@@ -184,3 +184,9 @@ Triggers an animation and removes 500 points from the user.
 #### !currentsong 
 
 Outputs the first song in the song queue and its requester in chat.
+
+#### !sudoku
+#### !sudoku 1
+
+Commit sudoku (get timed out). When used with parameter "force" (1), allows mods to get timed out as well.  
+This command is also invoked when messages contain "seppuku", "subaru" or similar words, but without parameter, so mods don't get timed out by default.
