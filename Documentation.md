@@ -162,6 +162,13 @@ Adds a song to the song queue if VIP gold status is active.
 
 Adds the specified amount of points to the target user. Requires moderator permissions or higher.
 
+#### !checklosses `[<event>]`
+#### !checkwins `[<event>]`
+
+Outputs information for the current user about how many points have been lost/won/total for a specific event type. "event" argument is optional and will display amounts for all events if not specified.  
+Event types (among others) are: duel, arena, bankheist, give.
+It can also be used to check the amount of points that have been added for specific events like "sub", "giftsub" (when giving), "pointrewardredemption", "bits".
+
 #### !give `<user> <amount>`
 
 Gives the target user the specified amount of points (removes points from the giving user).
