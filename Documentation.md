@@ -69,6 +69,12 @@ How the game works:
 
 Starts or joins a bankheist with a certain amount of chews as wager.
 
+### Cards
+
+#### !redeemcard
+
+Redeems a random card. Deducts a configurable amount of points (1000 per default). Limited to a certain number of cards per week.
+
 ## Administration
 #### !addalias `<name> <command> [optional <arguments>]`
 
