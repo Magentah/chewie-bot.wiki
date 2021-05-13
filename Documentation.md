@@ -84,9 +84,12 @@ Adds an alias (`<name>`) for an existing command (`<command>`) which can be call
 
 Adds a new command that outputs a specified message. Requires mod permissions or higher.
 
-Messages may contain placeholders like {1}, {2} etc. which will be filled with arguments provided to the command. If arguments are used, the command text will not be displayed if arguments are missing.
-
-Messages may also use the `{count}` variable. This outputs the number of times the command has been used.
+Text commands can use the following variables in messages:
+* Placeholders like {1}, {2} etc. will be filled with arguments provided to the command. If these variables are used in the text, the command text will not be displayed if arguments are missing.
+* {uptime}: Current stream uptime
+* {time}: Local time according to the time zone configured in the bot
+* {count}: Outputs the number of times the command has been used
+* {username}: Name of the user calling the command 
 
 #### !addsong `<url>`
 
