@@ -75,6 +75,14 @@ Starts or joins a bankheist with a certain amount of chews as wager.
 
 Redeems a random card. Deducts a configurable amount of points (1000 per default). Limited to a certain number of cards per week.
 
+#### !offer `<card> <wanted card or amount chews> [<target user>]`
+#### !trade `...`
+#### !acceptoffer
+#### !accepttrade
+
+Offers a card the user owns for trading. Cards can be traded for any other named card or a certain amount of chews. A trade will be completed if another user uses !acceptoffer.  
+If a target user has been specified, only the named user can accept the trade.
+
 ## Administration
 #### !addalias `<name> <command> [optional <arguments>]`
 
