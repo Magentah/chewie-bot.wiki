@@ -83,6 +83,11 @@ Redeems a random card. Deducts a configurable amount of points (1000 per default
 Offers a card the user owns for trading. Cards can be traded for any other named card or a certain amount of chews. A trade will be completed if another user uses !acceptoffer.  
 If a target user has been specified, only the named user can accept the trade.
 
+#### !recycleCard `<card name>`
+#### !recycle `<card name>`
+
+Disposes of the card specified and grants a certain amount of points (300 by default) in return.
+
 ## Administration
 #### !addalias `<name> <command> [optional <arguments>]`
 
