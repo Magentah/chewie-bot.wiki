@@ -104,7 +104,7 @@ Text commands can use the following variables in messages:
 * {count}: Outputs the number of times the command has been used
 * {username}: Name of the user calling the command 
 
-#### !addsong `<url>`
+#### !addsong `<url> [optional <for user>]`
 
 Adds a new song to the song queue. Requires mod permissions or higher.
 
