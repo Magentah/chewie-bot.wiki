@@ -171,8 +171,10 @@ Adds a number of permanent VIP requests to a user. Also increases the VIP expiry
 Adds a number of gold VIP weeks to a user. Requires Broadcaster permissions or higher.
 
 #### !vip
+#### !vip `[<user>]`
 
-Outputs VIP status information for a user. This includes number of permanent VIP requests, VIP expiry date and date of last VIP request made.
+Outputs VIP status information for a user. This includes number of permanent VIP requests, VIP expiry date and date of last VIP request made.  
+"User" argument can only be used by mods to check the status of any user.
 
 #### !goldsong `<url>`
 
