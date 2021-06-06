@@ -94,8 +94,9 @@ Disposes of the card specified and grants a certain amount of points (300 by def
 Adds an alias (`<name>`) for an existing command (`<command>`) which can be called with a list of arguments (optional). Requires mod permissions or higher.
 
 #### !addcmd `<name> <message>`
+#### !editcmd `<name> <message>`
 
-Adds a new command that outputs a specified message. Requires mod permissions or higher.
+Adds/edits a command that outputs a specified message. Requires mod permissions or higher.
 
 Text commands can use the following variables in messages:
 * Placeholders like {1}, {2} etc. will be filled with arguments provided to the command. If these variables are used in the text, the command text will not be displayed if arguments are missing.
