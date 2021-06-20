@@ -2,7 +2,7 @@
 
 ## Song queue
 
-For keeping track if songs to play, songs can be added to the song queue. This happens either automatically (for donations) or through commands.  
+For keeping track of songs to play, songs can be added to the song queue. This happens either automatically (for donations) or through commands.  
 Songs can be added from Youtube and Spotify URLs (if configured).
 
 The song queue can be seen by anyone in the web UI. For displaying on stream, the current song title can be integrated per browser source (https://example.com/#currentsong).
