@@ -15,7 +15,7 @@ Random song titles can be selected using the !random command.
 
 ## Points and leaderboard
 
-Points can be attained by redeeming channel points, donating, subscribing or gambling.  
+Points can be attained by redeeming channel points, donating, donating bits, subscribing or gambling. Anniversary resubs (12 months, 24 months etc.) give bonus points.
 
 Users with the most points will be displayed on the leaderboard.
 
@@ -29,13 +29,13 @@ By default, there is a limit of cards that can be redeemed per week (new week al
 
 Custom commands that output certain information can be added (for details see below).
 
-Additional to commands, it is also possible to create command aliases which execute existing commands. Aliases can also include arguments that are passed to the command when executing.
+Additional to commands, it is also possible to create command aliases which execute existing commands. Aliases can include arguments that are passed to the command when executing.
 
 ## Achievements
 
-For certain events, achievements can be configured that are awarded to users as soon as a certain amount is reached. 
+For certain events, achievements can be configured that are awarded to users as soon as a certain amount of something is reached. 
 
-Awards can be seasonal and are then awarded at the end of a season. When an accouncement message is provided, the message will be posted to the chat when the achievement has been awarded (messages can include a {user} and {amount} variable).
+Awards can be seasonal and are then awarded at the end of a season. When an accouncement message is provided, the message will be posted to the chat when the achievement has been awarded (messages can include a `{user}` and `{amount}` variable).
 
 ## VIP gold
 
