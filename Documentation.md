@@ -89,13 +89,13 @@ User joins an arena event with the determined entrance fee.
 ### Auction
 
 How it works:
-1. Mod starts auction with `!auction <minamount> <item> <duration>`
+1. Mod starts auction with `!auction <minamount> "<item>" <duration>`
 2. Any amount of users can join with `!bid <amount>` while auction is running. Adds an additonal 20 seconds to the timer if a bid has been made near the end of the auction.
 3. Winner is user with highest bid.
 
-#### !auction `<minamount> <item> [optional <duration>]`
+#### !auction `<minamount> "<item>" [optional <duration>]`
 
-Starts a new auction with a minimum bid (can be 0), an item (single word) and a maximum duration in minutes. If no duration is specified, the auction ends when manually closed. Requires mod permissions or higher.
+Starts a new auction with a minimum bid (can be 0), an item (single word) and a maximum duration in minutes. If no duration is specified, the auction ends when manually closed. Requires mod permissions or higher. "Item" should be quoted (at least if it contains a space).
 
 #### !auction `close`
 Closes an auction and announces the highest bidder. Requires mod permissions or higher.
