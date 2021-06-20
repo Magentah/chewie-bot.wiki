@@ -1,3 +1,72 @@
+# Feature overview 
+
+## Song queue
+
+For keeping track if songs to play, songs can be added to the song queue. This happens either automatically (for donations) or through commands.  
+Songs can be added from Youtube and Spotify URLs (if configured).
+
+The song queue can be seen by anyone in the web UI. For displaying on stream, the current song title can be integrated per browser source (https://example.com/#currentsong).
+
+## Song list
+
+Provides access to a list of all songs that can be requested. Can be viewed in the web UI.
+
+Random song titles can be selected using the !random command.
+
+## Points and leaderboard
+
+Points can be attained by redeeming channel points, donating, subscribing or gambling.  
+
+Users with the most points will be displayed on the leaderboard.
+
+## Cards
+
+Users can collect trading cards. For getting a new random card, users can use the redeem command. Cards can be traded with other users or recycled (= exchanging duplicate cards for a small amount of points).
+
+By default, there is a limit of cards that can be redeemed per week (new week always starts on Monday).
+
+## Commands
+
+Custom commands that output certain information can be added (for details see below).
+
+Additional to commands, it is also possible to create command aliases which execute existing commands. Aliases can also include arguments that are passed to the command when executing.
+
+## Achievements
+
+For certain events, achievements can be configured that are awarded to users as soon as a certain amount is reached. 
+
+Awards can be seasonal and are then awarded at the end of a season. When an accouncement message is provided, the message will be posted to the chat when the achievement has been awarded (messages can include a {user} and {amount} variable).
+
+## VIP gold
+
+VIP gold status allows users to request songs directly through the bot. By default, VIP gold status is valid for a certain amount of time, but it is also posssible to add permanent VIP gold requests.
+
+VIP gold status is added when
+* User donates 50 USD. Adds 4 weeks. Requires that user name in donation matches Twitch user name in chat, otherwise gold VIP needs to be added manually.
+* User subscribes with T3. Adds 2 weeks.
+* User gets a T3 gift subscription. Adds 1 week to the giver and 1 week to the user who got the gift.
+
+When gold VIP is given to the user, it starts at the day of the subscription and ends within 7 days (× number of weeks). So a subscription started at Monday is valid until Sunday (inclusive), a subscription starting at Tuesday is valid until Monday (inclusive). This means that a user has always 7 days time to make a request independently of when the subscription starts. However, if subscription starts on Friday and a request is made that day, the user cannot make another request before Friday next week.
+
+When permanent VIP gold is given to the user, it adds one permanent request and one week of regular VIP gold. When a goldsong is then used, it will always decrease the amount of permanent requests by one (if any are left), independently of a regular VIP gold. This way getting a permanent request will not void an active (or added later) VIP gold status.
+
+### Example
+| Event                                                  | VIP valid until  | VIP permanent requests | Last request made | Earliest next request |
+|--------------------------------------------------------|------------------|------------------------|-------------------|-----------------------|
+| April 1st (Thu): User gets 1 month (= 4 weeks) of gold | April 28th (Wed) | 0                      |                   |                       |
+| April 2nd (Fri): User requests a song                  | ""               | ""                     | April 2nd (Fri)   | April 8th (Thu)       |
+| April 5th (Mon): User gets one permanent request       | May 5th (Wed)    | 1                      | ""                | ""                    |
+| April 8th (Thu) User requests a song                   | ""               | 0                      | April 8th (Thu)   | April 15th (Thu)      |
+
+
+## Additonal features
+
+The following features are available (see command documentation for further details):
+
+* Quoting system
+* Auction
+* Games
+
 # Commands
 
 ## Games
@@ -64,6 +133,8 @@ How the game works:
 1. First user starts a bankheist with `!bankheist <amount>`
 2. Any amount of users can join using `!bankheist <amount>` (each user can choose an individual amount).
 3. After the time has passed, the heist is initiated. Users will win (get a certain percentage their points bonus) or lose (lose all points that have been put in) randomly.
+
+Bankheist messages need to be configured in the UI. When multiple messages are added for a single event type (for example "everyone wins"), one of them is randomly selected. Messages for "everyone loses" can include "sudoku" to trigger a special outcome.
 
 #### !bankheist `<amount>`
 
@@ -143,23 +214,6 @@ Posts a random quote from the database to the chat.
 If an ID is given, posts the quote with the ID in chat. Otherwise searches for a quote that contains the given term.
 
 ## VIP
-
-VIP gold status is added when
-* User donates 50 USD. Adds 4 weeks. Requires that user name in donation matches Twitch user name in chat, otherwise gold VIP needs to be added manually.
-* User subscribes with T3. Adds 2 weeks.
-* User gets a T3 gift subscription. Adds 1 week to the giver and 1 week to the user who got the gift.
-
-When gold VIP is given to the user, it starts at the day of the subscription and ends within 7 days (× number of weeks). So a subscription started at Monday is valid until Sunday (inclusive), a subscription starting at Tuesday is valid until Monday (inclusive). This means that a user has always 7 days time to make a request independently of when the subscription starts. However, if subscription starts on Friday and a request is made that day, the user cannot make another request before Friday next week.
-
-When permanent VIP gold is given to the user, it adds one permanent request and one week of regular VIP gold. When a goldsong is then used, it will always decrease the amount of permanent requests by one (if any are left), independently of a regular VIP gold. This way getting a permanent request will not void an active (or added later) VIP gold status.
-
-### Example
-| Event                                                  | VIP valid until  | VIP permanent requests | Last request made | Earliest next request |
-|--------------------------------------------------------|------------------|------------------------|-------------------|-----------------------|
-| April 1st (Thu): User gets 1 month (= 4 weeks) of gold | April 28th (Wed) | 0                      |                   |                       |
-| April 2nd (Fri): User requests a song                  | ""               | ""                     | April 2nd (Fri)   | April 8th (Thu)       |
-| April 5th (Mon): User gets one permanent request       | May 5th (Wed)    | 1                      | ""                | ""                    |
-| April 8th (Thu) User requests a song                   | ""               | 0                      | April 8th (Thu)   | April 15th (Thu)      |
 
 #### !addpermanentvip `<user> <amount>`
 #### !addpermavip `<user> <amount>`
