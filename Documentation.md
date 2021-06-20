@@ -46,7 +46,7 @@ VIP gold status is added when
 * User subscribes with T3. Adds 2 weeks.
 * User gets a T3 gift subscription. Adds 1 week to the giver and 1 week to the user who got the gift.
 
-When gold VIP is given to the user, it starts at the day of the subscription and ends within 7 days (× number of weeks). So a subscription started at Monday is valid until Sunday (inclusive), a subscription starting at Tuesday is valid until Monday (inclusive). This means that a user has always 7 days time to make a request independently of when the subscription starts. However, if subscription starts on Friday and a request is made that day, the user cannot make another request before Friday next week.
+When gold VIP is given to the user, it starts at the day of the subscription and ends within 7 days (× number of weeks). So a subscription started on Monday is valid until Sunday (inclusive), a subscription starting on Tuesday is valid until Monday (inclusive). This means that a user has always 7 days time to make a request independently of when the subscription starts. However, if subscription starts on Friday and a request is made that day, the user cannot make another request before Friday next week.
 
 When permanent VIP gold is given to the user, it adds one permanent request and one week of regular VIP gold. When a goldsong is then used, it will always decrease the amount of permanent requests by one (if any are left), independently of a regular VIP gold. This way getting a permanent request will not void an active (or added later) VIP gold status.
 
