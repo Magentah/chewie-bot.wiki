@@ -159,6 +159,10 @@ If a target user has been specified, only the named user can accept the trade.
 
 Disposes of the card specified and grants a certain amount of points (300 by default) in return.
 
+#### !redeemupgrade `<card name>`
+
+If available, exchanges a certain number of a cards (by default 100) with an upgrade of that card. 
+
 ## Administration
 #### !addalias `<name> <command> [optional <arguments>]`
 
