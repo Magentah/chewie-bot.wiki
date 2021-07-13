@@ -265,6 +265,16 @@ Displays the amount of chews of the given user user. "User" argument can only be
 
 Displays the top 10 or `<number>` (max. 25) users with the highest amount of points (showing rank, username and points).
 
+## Tax
+
+#### !taxboard `<number>`
+
+Displays the top 10 or `<number>` (max. 25) tax payers (by amount paid).
+
+#### !taxstreak `<number>`
+
+Displays the top 10 or `<number>` (max. 25) tax payers (by longest streak).
+
 ## Other
 #### !redeemclap
 #### !redeemcatjam
