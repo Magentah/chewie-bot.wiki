@@ -180,9 +180,9 @@ Text commands can use the following variables in messages:
 * {count}: Outputs the number of times the command has been used
 * {username}: Name of the user calling the command 
 
-#### !addsong `<url> [optional <for user>]`
+#### !addsong `<url> [optional <for user> <comments>]`
 
-Adds a new song to the song queue. Requires mod permissions or higher.
+Adds a new song to the song queue. Requires mod permissions or higher. Optional comments are displayed in the queue for the broadcaster.
 
 #### !delalias `<name>`
 
@@ -234,9 +234,9 @@ Adds a number of gold VIP weeks to a user. Requires Broadcaster permissions or h
 Outputs VIP status information for a user. This includes number of permanent VIP requests, VIP expiry date and date of last VIP request made.  
 "User" argument can only be used by mods to check the status of any user.
 
-#### !goldsong `<url>`
+#### !goldsong `<url> [<comments>]`
 
-Adds a song to the song queue if VIP gold status is active.
+Adds a song to the song queue if VIP gold status is active. Optional comments can be provided for the broadcaster.
 
 ## Points
 #### !add `<user> <amount>`
@@ -248,7 +248,7 @@ Adds the specified amount of points to the target user. Requires moderator permi
 #### !checklosses `[<event>]`
 #### !checkwins `[<event>]`
 
-Outputs information for the current user about how many points have been lost/won/total for a specific event type. "event" argument is optional and will display amounts for all events if not specified.  
+Outputs information for the current user about how many points have been lost/won/total for a specific event type. "event" argument is optional and will display amounts for all game events if not specified (use * for all event types).  
 Event types (among others) are: duel, arena, bankheist, give.
 It can also be used to check the amount of points that have been added for specific events like "sub", "giftsub" (when giving), "pointrewardredemption", "bits".
 
@@ -276,6 +276,11 @@ Displays the top 10 or `<number>` (max. 25) tax payers (by amount paid).
 Displays the top 10 or `<number>` (max. 25) tax payers (by longest streak).
 
 ## Other
+
+### !explain `<command name>`
+
+Outputs description and usage of a command. For text commands, outputs the text and configuration.
+
 #### !redeemclap
 #### !redeemcatjam
 #### !redeemcomfy
