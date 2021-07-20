@@ -277,7 +277,7 @@ Displays the top 10 or `<number>` (max. 25) tax payers (by longest streak).
 
 ## Other
 
-### !explain `<command name>`
+#### !explain `<command name>`
 
 Outputs description and usage of a command. For text commands, outputs the text and configuration.
 
