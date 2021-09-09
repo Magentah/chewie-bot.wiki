@@ -293,10 +293,16 @@ Triggers an animation and removes 50 (by default) points from the user.
 Outputs the first song in the song queue and its requester in chat.
 
 #### !random
-#### !random `<genre>`
+#### !random `<genre or tag>`
 #### !random `<search subject>`
 
 Selects a random (of all / by genre / by search subject) song from the song list and puts it into chat.
+
+#### !randomfav
+#### !randomfav `<genre or tag>`
+#### !randomfav `<search subject>`
+
+Selects a random (of all / by genre / by search subject) song from the user's favorite songs and puts it into chat.
 
 #### !sudoku
 #### !sudoku 1
