@@ -242,8 +242,11 @@ Adds a song to the song queue if VIP gold status is active. Optional comments ca
 #### !add `<user> <amount>`
 #### !addpoints `<user> <amount>`
 #### !addchews `<user> <amount>`
+#### !remove `<user> <amount>`
+#### !removepoints `<user> <amount>`
+#### !removechews `<user> <amount>`
 
-Adds the specified amount of points to the target user. Requires moderator permissions or higher.
+Adds/removes the specified amount of points to the target user. Requires moderator permissions or higher. `Amount` always has to be a positive number.
 
 #### !checklosses `[<event>]`
 #### !checkwins `[<event>]`
