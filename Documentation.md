@@ -307,6 +307,12 @@ Selects a random (of all / by genre / by search subject) song from the song list
 
 Selects a random (of all / by genre / by search subject) song from the user's favorite songs and puts it into chat.
 
+#### !randomuserfav `<username>`
+#### !randomuserfav `<username>` `<genre or tag>`
+#### !randomuserfav `<username>` `<search subject>`
+
+Selects a random (of all / by genre / by search subject) song from a specific user's favorite songs and puts it into chat.
+
 #### !sudoku
 #### !sudoku 1
 
