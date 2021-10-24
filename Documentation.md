@@ -179,6 +179,8 @@ Text commands can use the following variables in messages:
 * {time}: Local time according to the time zone configured in the bot
 * {count}: Outputs the number of times the command has been used
 * {username}: Name of the user calling the command 
+* {userfromargument}: If one of the command arguments indicates a user name (prefixed with @), this variable will contain the user name (without @). Otherwise, variable content will be the first argument.
+* {userlaststreaming}: Will output the stream category of the user in {userfromargument}.
 
 #### !addsong `<url> [optional <for user> <comments>]`
 
