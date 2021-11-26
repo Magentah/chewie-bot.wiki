@@ -280,6 +280,10 @@ Displays the top 10 or `<number>` (max. 25) tax payers (by amount paid).
 
 Displays the top 10 or `<number>` (max. 25) tax payers (by longest streak).
 
+#### !mytax
+
+Displays current and max tax streak, as well as total number of taxes paid for the current user.
+
 ## Other
 
 #### !explain `<command name>`
