@@ -284,22 +284,18 @@ Displays the top 10 or `<number>` (max. 25) tax payers (by longest streak).
 
 Displays current and max tax streak, as well as total number of taxes paid for the current user.
 
-## Other
-
-#### !explain `<command name>`
-
-Outputs description and usage of a command. For text commands, outputs the text and configuration.
-
-#### !redeemclap
-#### !redeemcatjam
-#### !redeemcomfy
-
-Triggers an animation and removes 50 (by default) points from the user.
+## Song requests / queue
 
 #### !song
 #### !currentsong 
 
 Outputs the first song in the song queue and its requester in chat.
+
+#### !lastrequest `<search subject>`
+
+Searches the history of song requests for a song that matches the search criteria and outputs the last time it has been requested and by whom. If the song found has been requested more than once, also shows a counter (only exact same song titles).
+
+## Songlist
 
 #### !random
 #### !random `<genre or tag>`
@@ -323,9 +319,18 @@ Selects a random (of all / by genre / by search subject) song from a specific us
 
 Checks if a song according to the search subject exists in the song list.
 
-### !lastrequest `<search subject>`
 
-Searches the history of song requests for a song that matches the search criteria and outputs the last time it has been requested and by whom. If the song found has been requested more than once, also shows a counter (only exact same song titles).
+## Other
+
+#### !explain `<command name>`
+
+Outputs description and usage of a command. For text commands, outputs the text and configuration.
+
+#### !redeemclap
+#### !redeemcatjam
+#### !redeemcomfy
+
+Triggers an animation and removes 50 (by default) points from the user.
 
 #### !sudoku
 #### !sudoku 1
