@@ -182,10 +182,6 @@ Text commands can use the following variables in messages:
 * {userfromargument}: If one of the command arguments indicates a user name (prefixed with @), this variable will contain the user name (without @). Otherwise, variable content will be the first argument.
 * {userlaststreaming}: Will output the stream category of the user in {userfromargument}.
 
-#### !addsong `<url> [optional <for user> <comments>]`
-
-Adds a new song to the song queue. Requires mod permissions or higher. Optional comments are displayed in the queue for the broadcaster.
-
 #### !delalias `<name>`
 
 Deletes a command alias (see !addalias). Requires mod permissions or higher.
@@ -290,6 +286,10 @@ Displays current and max tax streak, as well as total number of taxes paid for t
 #### !currentsong 
 
 Outputs the first song in the song queue and its requester in chat.
+
+#### !addsong `<url> [optional <for user> <comments>]`
+
+Adds a new song to the song queue. Requires mod permissions or higher. Optional comments are displayed in the queue for the broadcaster.
 
 #### !lastrequest `<search subject>`
 
