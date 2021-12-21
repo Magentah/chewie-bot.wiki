@@ -319,6 +319,14 @@ Selects a random (of all / by genre / by search subject) song from the user's fa
 
 Selects a random (of all / by genre / by search subject) song from a specific user's favorite songs and puts it into chat.
 
+#### !hassong `<search subject>`
+
+Checks if a song according to the search subject exists in the song list.
+
+### !lastrequest `<search subject>`
+
+Searches the history of song requests for a song that matches the search criteria and outputs the last time it has been requested and by whom. If the song found has been requested more than once, also shows a counter (only exact same song titles).
+
 #### !sudoku
 #### !sudoku 1
 
