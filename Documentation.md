@@ -353,6 +353,6 @@ Triggers an animation and removes 50 (by default) points from the user.
 Commit sudoku (get timed out). When used with parameter "force" (1), allows mods to get timed out as well.  
 This command is also invoked when messages contain "seppuku", "subaru" or similar words, but without parameter, so mods don't get timed out by default.
 
-#### !myStats <SongRequest|Sudoku|Redeem|SongPlayed|Songlist|Cards>
+#### !myStats `<SongRequest|Sudoku|Redeem|SongPlayed|Songlist|Cards>`
 
 Displays the number of times an event has happened for a user (for achievement progress tracking mainly).
