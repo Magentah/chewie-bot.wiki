@@ -154,10 +154,11 @@ Redeems a random card. Deducts a configurable amount of points (1000 per default
 Offers a card the user owns for trading. Cards can be traded for any other named card or a certain amount of chews. A trade will be completed if another user uses !acceptoffer.  
 If a target user has been specified, only the named user can accept the trade.
 
-#### !recycleCard `<card name>`
-#### !recycle `<card name>`
+#### !recycleCard `<card name> [<amount>]`
+#### !recycle `<card name> [<amount>]`
 
 Disposes of the card specified and grants a certain amount of points (300 by default) in return.
+If an amount is specified, all cards of a kind (max. the amount specified) except one will be recycled. Recycling the last card in possession requires an extra call to !recycle with amount 1 or no amount specified.
 
 #### !redeemupgrade `<card name>`
 
