@@ -288,6 +288,20 @@ Displays current and max tax streak, as well as total number of taxes paid for t
 
 Outputs the first song in the song queue and its requester in chat.
 
+#### !lastsong 
+
+Outputs the previously played song in the song queue and its requester in chat.
+
+#### !playedToday
+
+Outputs the number of songs played this stream (or last stream if stream has ended).
+
+
+#### !myQueue `[<user>]`
+#### !mq `[<user>]`
+
+Outputs the songs in queue and their positions for the current or specified user.
+
 #### !addsong `<url> [optional <for user> <comments>]`
 
 Adds a new song to the song queue. Requires mod permissions or higher. Optional comments are displayed in the queue for the broadcaster.
@@ -338,3 +352,7 @@ Triggers an animation and removes 50 (by default) points from the user.
 
 Commit sudoku (get timed out). When used with parameter "force" (1), allows mods to get timed out as well.  
 This command is also invoked when messages contain "seppuku", "subaru" or similar words, but without parameter, so mods don't get timed out by default.
+
+#### !myStats <SongRequest|Sudoku|Redeem|SongPlayed|Songlist|Cards>
+
+Displays the number of times an event has happened for a user (for achievement progress tracking mainly).
