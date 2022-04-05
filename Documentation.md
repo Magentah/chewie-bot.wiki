@@ -162,9 +162,14 @@ If an amount is specified, all cards of a kind (max. the amount specified) excep
 
 #### !redeemupgrade `<card name>`
 
-If available, exchanges a certain number of a cards (by default 100) with an upgrade of that card. 
+If available, exchanges a certain number of cards (by default 100) with an upgrade of that card. 
 
 ## Administration
+
+#### !setreadonly `1|0`
+
+Enables or disables read-only mode. If enabled, users can no longer gain or lose points, meaning that all commands which would do that are disabled (including UI and rewards for donations etc.). Outputs the current state when no argument is given.
+
 #### !addalias `<name> <command> [optional <arguments>]`
 
 Adds an alias (`<name>`) for an existing command (`<command>`) which can be called with a list of arguments (optional). Requires mod permissions or higher.
