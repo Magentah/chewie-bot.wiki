@@ -168,7 +168,8 @@ If available, exchanges a certain number of cards (by default 100) with an upgra
 
 #### !setreadonly `1|0`
 
-Enables or disables read-only mode. If enabled, users can no longer gain or lose points, meaning that all commands which would do that are disabled (including UI and rewards for donations etc.). Outputs the current state when no argument is given.
+Enables or disables read-only mode. If enabled, users can no longer gain or lose points, meaning that all commands which would do that are disabled (including UI and rewards for donations etc.). Outputs the current state when no argument is given.  
+Requires mod permissions or higher.
 
 #### !addalias `<name> <command> [optional <arguments>]`
 
