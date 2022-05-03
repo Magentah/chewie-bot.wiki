@@ -142,9 +142,9 @@ Starts or joins a bankheist with a certain amount of chews as wager.
 
 ### Cards
 
-#### !redeemcard
+#### !redeemcard `[<number of pulls>]`
 
-Redeems a random card. Deducts a configurable amount of points (1000 per default). Limited to a certain number of cards per week.
+Redeems a random card. Deducts a configurable amount of points (1000 per default). Limited to a certain number of cards per week. By providing a number of pulls, more than one card pull be pulled at once.
 
 #### !offer `<card> <wanted card or amount chews> [<target user>]`
 #### !trade `...`
@@ -188,6 +188,7 @@ Text commands can use the following variables in messages:
 * {username}: Name of the user calling the command 
 * {userfromargument}: If one of the command arguments indicates a user name (prefixed with @), this variable will contain the user name (without @). Otherwise, variable content will be the first argument.
 * {userlaststreaming}: Will output the stream category of the user in {userfromargument}.
+* {userfollowage}: Will output the follow age of the current user / user in {userfromargument}.
 
 #### !delalias `<name>`
 
