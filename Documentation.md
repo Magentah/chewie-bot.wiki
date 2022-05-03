@@ -144,7 +144,7 @@ Starts or joins a bankheist with a certain amount of chews as wager.
 
 #### !redeemcard `[<number of pulls>]`
 
-Redeems a random card. Deducts a configurable amount of points (1000 per default). Limited to a certain number of cards per week. By providing a number of pulls, more than one card pull be pulled at once.
+Redeems a random card. Deducts a configurable amount of points (1000 per default). Limited to a certain number of cards per week. By providing a number of pulls, more than one card can be pulled at once.
 
 #### !offer `<card> <wanted card or amount chews> [<target user>]`
 #### !trade `...`
