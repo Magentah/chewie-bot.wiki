@@ -189,6 +189,9 @@ Text commands can use the following variables in messages:
 * {userfromargument}: If one of the command arguments indicates a user name (prefixed with @), this variable will contain the user name (without @). Otherwise, variable content will be the first argument.
 * {userlaststreaming}: Will output the stream category of the user in {userfromargument}.
 * {userfollowage}: Will output the follow age of the current user / user in {userfromargument}.
+* {useroruserfromargument}: Will output the current user or user in {userfromargument}.
+* {streamtotal[7|30]}: Will output the total time streamed the last 7 / 30 days.
+* {streamaverage7[7|30]}: Will output the average duration per stream for the last 7 / 30 days.
 
 #### !delalias `<name>`
 
