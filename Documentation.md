@@ -347,6 +347,10 @@ Checks if a song according to the search subject exists in the song list.
 
 ## Other
 
+#### !announce `<command name>`
+
+Outputs the message of the command (must be a text command or alias) as an announcement in chat /announce).
+
 #### !explain `<command name>`
 
 Outputs description and usage of a command. For text commands, outputs the text and configuration.
@@ -358,10 +362,10 @@ Outputs description and usage of a command. For text commands, outputs the text 
 Triggers an animation and removes 50 (by default) points from the user.
 
 #### !sudoku
-#### !sudoku 1
+#### !sudoku <username>
 
-Commit sudoku (get timed out). When used with parameter "force" (1), allows mods to get timed out as well.  
-This command is also invoked when messages contain "seppuku", "subaru" or similar words, but without parameter, so mods don't get timed out by default.
+Commit sudoku (get timed out). When used with a parameter, the command is applied to a specific user.  
+This command is also invoked when messages contain "seppuku", "subaru" or similar words.
 
 #### !myStats `<SongRequest|Sudoku|Redeem|SongPlayed|Songlist|Cards>`
 
